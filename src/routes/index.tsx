@@ -293,9 +293,9 @@ function Contact() {
     <section id="contact" className="bg-blush py-20">
       <div className="mx-auto max-w-6xl px-4">
         <div className="text-center"><p className="section-eyebrow">Order & Contact</p><h2 className="font-display mt-2 text-3xl font-bold md:text-4xl">Ordering is easy — just WhatsApp us</h2></div>
-        <div className="mt-12 grid gap-8 md:grid-cols-3">
+        <div className="mt-12 grid grid-cols-3 gap-2 sm:gap-4 md:gap-8">
           {steps.map((step, index) => (
-            <div key={step} className="menu-card p-8 text-center"><span className="font-display mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-primary text-xl font-bold text-primary-foreground">{index + 1}</span><p className="mt-4 text-muted-foreground">{step}</p></div>
+            <div key={step} className="menu-card min-w-0 p-2 text-center sm:p-5 md:p-8"><span className="font-display mx-auto flex h-8 w-8 items-center justify-center rounded-full bg-primary text-base font-bold text-primary-foreground sm:h-12 sm:w-12 sm:text-xl">{index + 1}</span><p className="mt-3 break-words text-[11px] leading-snug text-muted-foreground sm:mt-4 sm:text-sm">{step}</p></div>
           ))}
         </div>
         <div className="mt-14 grid items-center gap-10 rounded-3xl border border-border bg-card p-8 shadow-md md:grid-cols-2 md:p-12">

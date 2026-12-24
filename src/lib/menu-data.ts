@@ -10,6 +10,8 @@ import savouryMenuAsset from "@/assets/savoury-menu.webp";
 
 export type MenuItem = { name: string; price: string };
 
+export type MenuPlatter = { name: string; price: string };
+
 export type MenuSection = {
   title: string;
   image: string;
@@ -42,8 +44,8 @@ export const sweetMenu: MenuSection[] = [
     height: 742,
     alt: "Cadbury ganache bundt cake",
     items: [
-      { name: "Large Cadbury ganache bundt cake", price: "R300" },
-      { name: "Mini Cadbury ganache cakes", price: "R150 per dozen" },
+      { name: "Large Cadbury ganache bundt cake", price: "R350" },
+      { name: "Mini Cadbury ganache cakes", price: "R170 per dozen" },
     ],
   },
   {
@@ -53,7 +55,7 @@ export const sweetMenu: MenuSection[] = [
     height: 314,
     alt: "Freshly piped cupcakes",
     items: [
-      { name: "Carrot cupcakes with cream cheese", price: "R150 per dozen" },
+      { name: "Carrot cupcakes with cream cheese", price: "R170 per dozen" },
       { name: "Burfee cupcakes with cream", price: "R150 per dozen" },
       { name: "Vanilla cupcakes", price: "R150 per dozen" },
     ],
@@ -75,9 +77,9 @@ export const sweetMenu: MenuSection[] = [
     height: 542,
     alt: "Assorted classic dessert cups",
     items: [
-      { name: "Peppermint crisp tart", price: "R25 each" },
-      { name: "Trifle", price: "R25 each" },
-      { name: "Malva pudding", price: "R25 each" },
+      { name: "Peppermint crisp tart", price: "R30 each" },
+      { name: "Trifle", price: "R30 each" },
+      { name: "Malva pudding", price: "R30 each" },
     ],
   },
   {
@@ -103,11 +105,11 @@ export const savouryMenu: MenuSection[] = [
     alt: "Golden crispy samoosas",
     note: "Prices per dozen. Fresh halaal, highest quality ingredients.",
     items: [
-      { name: "Potato", price: "R45 per dozen" },
-      { name: "Chicken mince", price: "R50 per dozen" },
-      { name: "Mutton mince", price: "R55 per dozen" },
-      { name: "Cheese & corn", price: "R55 per dozen" },
-      { name: "Chicken jalapeno", price: "R65 per dozen" },
+      { name: "Potato", price: "R50 per dozen" },
+      { name: "Chicken mince", price: "R55 per dozen" },
+      { name: "Mutton mince", price: "R60 per dozen" },
+      { name: "Cheese & corn", price: "R60 per dozen" },
+      { name: "Chicken jalapeno", price: "R70 per dozen" },
     ],
   },
   {
@@ -117,9 +119,9 @@ export const savouryMenu: MenuSection[] = [
     height: 404,
     alt: "Golden homemade savoury pies",
     items: [
-      { name: "Sausage roll", price: "R70 per dozen" },
-      { name: "Creamy chicken", price: "R75 per dozen" },
-      { name: "Pepper steak", price: "R85 per dozen" },
+      { name: "Sausage roll", price: "R75 per dozen" },
+      { name: "Creamy chicken", price: "R80 per dozen" },
+      { name: "Pepper steak", price: "R90 per dozen" },
     ],
   },
   {
@@ -129,17 +131,26 @@ export const savouryMenu: MenuSection[] = [
     height: 537,
     alt: "Platter of mini savouries and heat-and-eat favourites",
     items: [
-      { name: "Mini aloo paratha", price: "R45 per dozen" },
-      { name: "Chicken half moons", price: "R50 per dozen" },
-      { name: "Mini chicken pizza", price: "R60 per dozen" },
-      { name: "Chicken spring rolls", price: "R65 per dozen" },
-      { name: "Chicken & mushroom quiche", price: "R70 per dozen" },
-      { name: "Mini steak pizza", price: "R70 per dozen" },
-      { name: "Chicken buns", price: "R80 per dozen" },
-      { name: "Steak buns", price: "R85 per dozen" },
-      { name: "Chicken tikka subs", price: "R85 per dozen" },
-      { name: "Chicken pittas", price: "R85 per dozen" },
-      { name: "Aamili savoury dip 250ml", price: "R45" },
+      { name: "Mini aloo paratha", price: "R50 per dozen" },
+      { name: "Chicken half moons", price: "R55 per dozen" },
+      { name: "Mini chicken pizza", price: "R65 per dozen" },
+      { name: "Chicken spring rolls", price: "R70 per dozen" },
+      { name: "Chicken & mushroom quiche", price: "R75 per dozen" },
+      { name: "Mini steak pizza", price: "R75 per dozen" },
+      { name: "Chicken buns", price: "R85 per dozen" },
+      { name: "Steak buns", price: "R90 per dozen" },
+      { name: "Chicken tikka subs", price: "R90 per dozen" },
+      { name: "Chicken pittas", price: "R90 per dozen" },
+      { name: "Aamili savoury dip 250ml", price: "R50" },
     ],
   },
+];
+
+export const savouryPlatters: MenuPlatter[] = [
+  { name: "Famous Savoury", price: "R455" },
+  { name: "Meat", price: "R590" },
+  { name: "Burger & Wraps", price: "R560" },
+  { name: "Party", price: "R560" },
+  { name: "Sandwich", price: "R370" },
+  { name: "Vegetarian", price: "R420" },
 ];

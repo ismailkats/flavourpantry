@@ -21,11 +21,12 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/90 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
-        <Link to="/" aria-label="Flavour Pantry GQ home">
-          <img src={logo} alt="Flavour Pantry GQ logo" width={1144} height={709} className="h-12 w-auto" />
+      <div className="mx-auto grid max-w-6xl grid-cols-[1fr_auto_1fr] items-center px-4 py-2 md:flex md:flex-col md:gap-3 md:py-3">
+        <span aria-hidden="true" className="md:hidden" />
+        <Link to="/" aria-label="Flavour Pantry GQ home" className="col-start-2 justify-self-center">
+          <img src={logo} alt="Flavour Pantry GQ logo" width={1144} height={709} className="h-14 w-auto md:h-16" />
         </Link>
-        <nav className="hidden items-center gap-8 md:flex" aria-label="Main navigation">
+        <nav className="hidden items-center justify-center gap-5 md:flex xl:gap-8" aria-label="Main navigation">
           {navLinks.map((link) => (
             <Link
               key={link.label}
@@ -46,7 +47,7 @@ export function SiteHeader() {
         </nav>
         <button
           type="button"
-          className="text-foreground md:hidden"
+          className="col-start-3 row-start-1 justify-self-end text-foreground md:hidden"
           onClick={() => setOpen((current) => !current)}
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
@@ -55,7 +56,7 @@ export function SiteHeader() {
         </button>
       </div>
       {open && (
-        <nav className="flex flex-col gap-1 border-t border-border bg-background px-4 py-4 md:hidden" aria-label="Mobile navigation">
+        <nav className="col-span-3 row-start-2 flex flex-col gap-1 border-t border-border bg-background px-4 py-4 md:hidden" aria-label="Mobile navigation">
           {navLinks.map((link) => (
             <Link
               key={link.label}

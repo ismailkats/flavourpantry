@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 import { MenuPage } from "@/components/menu-page";
-import { savouryMenu } from "@/lib/menu-data";
+import { savouryMenu, savouryPlatters } from "@/lib/menu-data";
 
 export const Route = createFileRoute("/savoury")({
   head: () => ({
@@ -18,5 +18,5 @@ export const Route = createFileRoute("/savoury")({
 });
 
 function SavouryPage() {
-  return <MenuPage eyebrow="Savoury Menu" title="Samoosas, pies and halaal savouries" intro="Freshly prepared with quality halaal ingredients, ready for family tables, functions and easy entertaining." sections={savouryMenu} />;
+  return <MenuPage eyebrow="Savoury Menu" title="Samoosas, pies and halaal savouries" intro="Freshly prepared with quality halaal ingredients, ready for family tables, functions and easy entertaining." sections={savouryMenu} featuredMobileIndex={2} platters={savouryPlatters} />;
 }

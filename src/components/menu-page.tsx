@@ -1,8 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowLeft, MessageCircle } from "lucide-react";
 
-import type { MenuPlatter, MenuSection } from "@/lib/menu-data";
-import { orderLink, SiteFooter, SiteHeader, waLink } from "@/components/site-shell";
+import type { MenuSection } from "@/lib/menu-data";
+import { orderLink, SiteFooter, SiteHeader } from "@/components/site-shell";
 
 function MenuCard({ section, fullWidthMobile = false }: { section: MenuSection; fullWidthMobile?: boolean }) {
   return (
@@ -35,14 +35,12 @@ export function MenuPage({
   intro,
   sections,
   featuredMobileIndex,
-  platters,
 }: {
   eyebrow: string;
   title: string;
   intro: string;
   sections: MenuSection[];
   featuredMobileIndex?: number;
-  platters?: MenuPlatter[];
 }) {
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -64,32 +62,6 @@ export function MenuPage({
             {sections.map((section, index) => <MenuCard key={section.title} section={section} fullWidthMobile={index === featuredMobileIndex} />)}
           </div>
         </section>
-        {platters && (
-          <section aria-labelledby="savoury-platter-heading" className="bg-blush py-14 md:py-20">
-            <div className="mx-auto max-w-6xl px-4">
-              <div className="text-center">
-                <p className="section-eyebrow">Fresh for sharing</p>
-                <h2 id="savoury-platter-heading" className="font-display mt-2 text-3xl font-bold md:text-4xl">Savoury Platters</h2>
-              </div>
-              <div className="mt-8 grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-6">
-                {platters.map((platter) => (
-                  <article key={platter.name} className="menu-card flex min-w-0 flex-col p-3 sm:p-5 md:p-6">
-                    <h3 className="font-display text-base font-bold sm:text-xl">{platter.name}</h3>
-                    <p className="font-display mt-3 text-2xl font-bold text-primary sm:text-3xl">{platter.price}</p>
-                    <a
-                      href={waLink(`Hi Flavour Pantry! I'd like to order the ${platter.name} platter for ${platter.price}.`)}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="btn-outline mt-4 w-full !px-2 !py-2.5 text-center text-xs sm:text-sm"
-                    >
-                      Order on WhatsApp
-                    </a>
-                  </article>
-                ))}
-              </div>
-            </div>
-          </section>
-        )}
       </main>
       <SiteFooter />
     </div>

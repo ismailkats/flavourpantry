@@ -7,10 +7,15 @@ import fancyCakesAsset from "@/assets/fancy-cakes-platter.webp";
 import pieAsset from "@/assets/pie-menu.webp";
 import samoosaAsset from "@/assets/samoosa-menu.webp";
 import savouryMenuAsset from "@/assets/savoury-menu.webp";
+import pecanCakePhoto from "@/assets/pecan-cake.webp";
+import rectangularCakePhoto from "@/assets/rectangular-cake.webp";
+import celebrateCakePhoto from "@/assets/celebrate-cake.webp";
+import birthdayCakePhoto from "@/assets/birthday-cake.webp";
+import matricCakePhoto from "@/assets/large-matric-cake.webp";
 
 export type MenuItem = { name: string; price: string };
 
-export type MenuPlatter = { name: string; price: string };
+export type MenuPlatter = { name: string; price: string; pieces: string; items: string[] };
 
 export type MenuSection = {
   title: string;
@@ -58,6 +63,7 @@ export const sweetMenu: MenuSection[] = [
       { name: "Carrot cupcakes with cream cheese", price: "R170 per dozen" },
       { name: "Burfee cupcakes with cream", price: "R150 per dozen" },
       { name: "Vanilla cupcakes", price: "R150 per dozen" },
+      { name: "12 matching cupcakes", price: "R200" },
     ],
   },
   {
@@ -69,6 +75,46 @@ export const sweetMenu: MenuSection[] = [
     description:
       "5 inch bento cake — perfect for Eid gatherings, family visits and sweet moments of celebration.",
     items: [{ name: "5 inch bento cake", price: "R250" }],
+  },
+  {
+    title: "6 inch Pecan Cake",
+    image: pecanCakePhoto,
+    width: 1218,
+    height: 1292,
+    alt: "6 inch pecan cake",
+    items: [{ name: "6 inch Pecan Cake", price: "R380" }],
+  },
+  {
+    title: "Rectangular Cake",
+    image: rectangularCakePhoto,
+    width: 1600,
+    height: 900,
+    alt: "Rectangular celebration cake",
+    items: [{ name: "Rectangular Cake", price: "R400" }],
+  },
+  {
+    title: "Celebrate Cake",
+    image: celebrateCakePhoto,
+    width: 941,
+    height: 1672,
+    alt: "Celebrate cake",
+    items: [{ name: "Celebrate Cake", price: "R580" }],
+  },
+  {
+    title: "Birthday Cake",
+    image: birthdayCakePhoto,
+    width: 1167,
+    height: 1348,
+    alt: "Birthday cake",
+    items: [{ name: "Birthday Cake", price: "R650" }],
+  },
+  {
+    title: "Large Matric Cake",
+    image: matricCakePhoto,
+    width: 1600,
+    height: 900,
+    alt: "Large matric celebration cake",
+    items: [{ name: "Large Matric Cake", price: "R750" }],
   },
   {
     title: "Classic Desserts",
@@ -141,16 +187,47 @@ export const savouryMenu: MenuSection[] = [
       { name: "Steak buns", price: "R90 per dozen" },
       { name: "Chicken tikka subs", price: "R90 per dozen" },
       { name: "Chicken pittas", price: "R90 per dozen" },
+      { name: "Chicken tramazini", price: "R90 per dozen" },
       { name: "Aamili savoury dip 250ml", price: "R50" },
     ],
   },
 ];
 
 export const savouryPlatters: MenuPlatter[] = [
-  { name: "Famous Savoury", price: "R455" },
-  { name: "Meat", price: "R590" },
-  { name: "Burger & Wraps", price: "R560" },
-  { name: "Party", price: "R560" },
-  { name: "Sandwich", price: "R370" },
-  { name: "Vegetarian", price: "R420" },
+  {
+    name: "Famous Savoury Platter",
+    price: "R455",
+    pieces: "60 pcs",
+    items: ["12 Chicken & mushroom pies", "12 Chicken samoosas", "12 Half-moons", "12 Vienna pizza", "12 Spring rolls"],
+  },
+  {
+    name: "Meat Platter",
+    price: "R590",
+    pieces: "60 pcs",
+    items: ["12 Sliders (beef or chicken)", "12 Chicken strips", "12 Meatballs (beef or chicken)", "12 Chicken pittas", "12 Chicken wraps"],
+  },
+  {
+    name: "Burger & Wraps Platter",
+    price: "R560",
+    pieces: "50 pcs",
+    items: ["25 Sliders (beef or chicken)", "25 Wraps"],
+  },
+  {
+    name: "Party Platter",
+    price: "R560",
+    pieces: "60 pcs",
+    items: ["12 Bao buns", "12 Chicken pittas", "12 Wraps", "12 Samoosas", "12 Pies"],
+  },
+  {
+    name: "Sandwich Platter",
+    price: "R370",
+    pieces: "48 pcs",
+    items: ["12 Egg & mayo", "12 Cheese & tomato", "12 Chicken & mayo", "12 Tuna & mayo"],
+  },
+  {
+    name: "Vegetarian Platter",
+    price: "R420",
+    pieces: "60 pcs",
+    items: ["12 Cheese & corn samoosas", "12 Margarita pizzas", "12 Veggie spring rolls", "12 Spinach & feta quiches", "12 Creamy masala veggie pies"],
+  },
 ];

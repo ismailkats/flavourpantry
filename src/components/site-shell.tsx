@@ -97,6 +97,20 @@ export function FloatingWhatsApp() {
   );
 }
 
+export function OrderingPolicies() {
+  return (
+    <section aria-labelledby="ordering-policies-heading" className="mt-8 rounded-2xl border border-border bg-card p-5 shadow-sm sm:p-7">
+      <h3 id="ordering-policies-heading" className="font-display text-xl font-bold">Before you order</h3>
+      <ul className="mt-3 grid gap-2 text-sm text-muted-foreground sm:grid-cols-2">
+        <li>At least 4 days’ notice is required.</li>
+        <li>Collection in Malabar, Gqeberha only; no delivery.</li>
+        <li>Pay by cash or EFT: deposit plus balance on collection, or full payment.</li>
+        <li>Deposits are non-refundable once ingredients have been purchased for your order.</li>
+      </ul>
+    </section>
+  );
+}
+
 export function SiteFooter() {
   return (
     <footer className="border-t border-border bg-background py-8 pb-24">
@@ -105,6 +119,7 @@ export function SiteFooter() {
           <img src={logo} alt="Flavour Pantry GQ logo" width={1144} height={709} className="h-14 w-auto" loading="lazy" />
         </Link>
         <p className="text-sm text-muted-foreground">Where sweet meets savoury · Malabar, Gqeberha</p>
+        <p className="max-w-2xl text-sm text-muted-foreground">Goodies are prepared in a kitchen that handles eggs, nuts, gluten, and dairy, and all ingredients are strictly halaal.</p>
         <p className="max-w-lg text-sm font-medium text-foreground">Like and follow us on our social media platforms for our latest menus and specials.</p>
         <div className="flex gap-3">
           <a href="https://www.facebook.com/share/19USZ4t3z4/" target="_blank" rel="noreferrer" aria-label="Flavour Pantry GQ on Facebook" className="rounded-full bg-accent p-2.5 text-primary">

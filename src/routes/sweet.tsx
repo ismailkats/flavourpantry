@@ -7,9 +7,9 @@ export const Route = createFileRoute("/sweet")({
   head: () => ({
     meta: [
       { title: "Sweet Menu | Flavour Pantry GQ" },
-      { name: "description", content: "Browse Flavour Pantry GQ's cakes, cupcakes, cheesecakes, desserts and sweet platters, baked fresh in Malabar." },
+      { name: "description", content: "Browse Flavour Pantry GQ's celebration cakes, cupcakes, cheesecakes, desserts and sweet platters, baked fresh in Malabar." },
       { property: "og:title", content: "Sweet Menu | Flavour Pantry GQ" },
-      { property: "og:description", content: "Cakes, cupcakes, cheesecakes, desserts and sweet platters baked fresh in Malabar, Gqeberha." },
+      { property: "og:description", content: "Celebration cakes, cupcakes, cheesecakes, desserts and sweet platters baked fresh in Malabar, Gqeberha." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

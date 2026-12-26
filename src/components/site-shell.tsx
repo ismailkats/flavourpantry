@@ -13,6 +13,8 @@ const navLinks = [
   { label: "Home", to: "/" as const },
   { label: "Sweet", to: "/sweet" as const },
   { label: "Savoury", to: "/savoury" as const },
+  { label: "Combos & Platters", to: "/combos-and-platters" as const },
+  { label: "Gallery", to: "/gallery" as const },
   { label: "About Us", to: "/about" as const },
 ];
 
@@ -102,9 +104,9 @@ export function OrderingPolicies() {
     <section aria-labelledby="ordering-policies-heading" className="mt-8 rounded-2xl border border-border bg-card p-5 shadow-sm sm:p-7">
       <h3 id="ordering-policies-heading" className="font-display text-xl font-bold">Before you order</h3>
       <ul className="mt-3 grid gap-2 text-sm text-muted-foreground sm:grid-cols-2">
-        <li>At least 4 days’ notice is required.</li>
-        <li>Collection in Malabar, Gqeberha only; no delivery.</li>
-        <li>Pay by cash or EFT: deposit plus balance on collection, or full payment.</li>
+        <li>A minimum of 4 days’ advance notice is required.</li>
+        <li>Collection in Malabar, Gqeberha only.</li>
+        <li>Cash or EFT deposit confirms your order; pay the balance on collection or pay in full upfront.</li>
         <li>Deposits are non-refundable once ingredients have been purchased for your order.</li>
       </ul>
     </section>

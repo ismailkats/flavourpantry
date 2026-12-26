@@ -11,6 +11,8 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
+import { Route as CombosAndPlattersRouteImport } from './routes/combos-and-platters'
+import { Route as GalleryRouteImport } from './routes/gallery'
 import { Route as SavouryRouteImport } from './routes/savoury'
 import { Route as SweetRouteImport } from './routes/sweet'
 
@@ -22,6 +24,16 @@ const IndexRoute = IndexRouteImport.update({
 const AboutRoute = AboutRouteImport.update({
   id: '/about',
   path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CombosAndPlattersRoute = CombosAndPlattersRouteImport.update({
+  id: '/combos-and-platters',
+  path: '/combos-and-platters',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GalleryRoute = GalleryRouteImport.update({
+  id: '/gallery',
+  path: '/gallery',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SavouryRoute = SavouryRouteImport.update({
@@ -38,12 +50,16 @@ const SweetRoute = SweetRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/combos-and-platters': typeof CombosAndPlattersRoute
+  '/gallery': typeof GalleryRoute
   '/savoury': typeof SavouryRoute
   '/sweet': typeof SweetRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/combos-and-platters': typeof CombosAndPlattersRoute
+  '/gallery': typeof GalleryRoute
   '/savoury': typeof SavouryRoute
   '/sweet': typeof SweetRoute
 }
@@ -51,20 +67,33 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/combos-and-platters': typeof CombosAndPlattersRoute
+  '/gallery': typeof GalleryRoute
   '/savoury': typeof SavouryRoute
   '/sweet': typeof SweetRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/about' | '/savoury' | '/sweet'
+  fullPaths:
+    '/' | '/about' | '/combos-and-platters' | '/gallery' | '/savoury' | '/sweet'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/about' | '/savoury' | '/sweet'
-  id: '__root__' | '/' | '/about' | '/savoury' | '/sweet'
+  to:
+    '/' | '/about' | '/combos-and-platters' | '/gallery' | '/savoury' | '/sweet'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/combos-and-platters'
+    | '/gallery'
+    | '/savoury'
+    | '/sweet'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
+  CombosAndPlattersRoute: typeof CombosAndPlattersRoute
+  GalleryRoute: typeof GalleryRoute
   SavouryRoute: typeof SavouryRoute
   SweetRoute: typeof SweetRoute
 }
@@ -83,6 +112,20 @@ declare module '@tanstack/react-router' {
       path: '/about'
       fullPath: '/about'
       preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/combos-and-platters': {
+      id: '/combos-and-platters'
+      path: '/combos-and-platters'
+      fullPath: '/combos-and-platters'
+      preLoaderRoute: typeof CombosAndPlattersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gallery': {
+      id: '/gallery'
+      path: '/gallery'
+      fullPath: '/gallery'
+      preLoaderRoute: typeof GalleryRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/savoury': {
@@ -105,6 +148,8 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
+  CombosAndPlattersRoute: CombosAndPlattersRoute,
+  GalleryRoute: GalleryRoute,
   SavouryRoute: SavouryRoute,
   SweetRoute: SweetRoute,
 }

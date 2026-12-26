@@ -39,7 +39,6 @@ import cake6Img from "@/assets/CAKE 6.jpg";
 import cake7Img from "@/assets/CAKE 7.jpg";
 import cake8Img from "@/assets/CAKE 8.jpg";
 import cakeImg from "@/assets/CAKE.jpg";
-import cakes5Img from "@/assets/CAKES.jpeg5";
 import cheeseCakesImg from "@/assets/CHEESE CAKES.jpg";
 import comboImg from "@/assets/combo.jpg";
 import cupcakes2Img from "@/assets/CUPCAKES 2.jpg";
@@ -49,7 +48,6 @@ import dessertsImg from "@/assets/DESSERTS.jpg";
 import elsaImg from "@/assets/ELSA.jpg";
 import fancyCakes3Img from "@/assets/FANCY CAKES. 3.jpg";
 import fancyCakes4Img from "@/assets/FANCY CAKES. 4.jpg";
-import fancyCakes2Img from "@/assets/FANCY CAKES.jpeg2";
 import fancyCakesImg from "@/assets/FANCY CAKES.jpg";
 import ganacheImg from "@/assets/GANACHE.jpg";
 import wa202512260026 from "@/assets/IMG-20251226-WA0026.jpg";
@@ -111,7 +109,6 @@ export const galleryImages: GalleryImage[] = [
   { title: "Cake 7", src: cake7Img, alt: "Custom celebration cake", width: 1200, height: 900 },
   { title: "Cake 8", src: cake8Img, alt: "Custom celebration cake", width: 1200, height: 900 },
   { title: "Cake", src: cakeImg, alt: "Custom celebration cake", width: 1200, height: 900 },
-  { title: "Cakes Selection", src: cakes5Img, alt: "Assorted cakes by Flavour Pantry GQ", width: 1200, height: 900 },
   { title: "Cheesecakes", src: cheeseCakesImg, alt: "Cheesecakes by Flavour Pantry GQ", width: 1200, height: 900 },
   { title: "Combo", src: comboImg, alt: "Sweet and savoury combo by Flavour Pantry GQ", width: 1200, height: 900 },
   { title: "Cupcakes 2", src: cupcakes2Img, alt: "Decorated cupcakes", width: 1200, height: 900 },
@@ -121,7 +118,6 @@ export const galleryImages: GalleryImage[] = [
   { title: "Elsa Cake", src: elsaImg, alt: "Elsa-themed celebration cake", width: 1200, height: 900 },
   { title: "Fancy Cakes 3", src: fancyCakes3Img, alt: "Assorted fancy cakes", width: 1200, height: 900 },
   { title: "Fancy Cakes 4", src: fancyCakes4Img, alt: "Assorted fancy cakes", width: 1200, height: 900 },
-  { title: "Fancy Cakes 2", src: fancyCakes2Img, alt: "Assorted fancy cakes", width: 1200, height: 900 },
   { title: "Fancy Cakes", src: fancyCakesImg, alt: "Assorted fancy cakes", width: 1200, height: 900 },
   { title: "Ganache", src: ganacheImg, alt: "Chocolate ganache treat", width: 1200, height: 900 },
   { title: "WhatsApp Showcase 1", src: wa202512260026, alt: "Flavour Pantry GQ order showcase", width: 1200, height: 900 },

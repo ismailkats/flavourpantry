@@ -135,9 +135,9 @@ export const sweetMenu: MenuSection[] = [
     height: 948,
     alt: "Assorted mini cheesecakes",
     items: [
-      { name: "Blueberry cheesecake", price: "R30 each" },
-      { name: "Strawberry cheesecake", price: "R30 each" },
-      { name: "Pineapple cheesecake", price: "R30 each" },
+      { name: "Blueberry cheesecake", price: "R25 each" },
+      { name: "Strawberry cheesecake", price: "R25 each" },
+      { name: "Pineapple cheesecake", price: "R25 each" },
     ],
   },
 ];

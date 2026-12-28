@@ -92,18 +92,14 @@ function Hero() {
         </div>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
           <a href="#menus" className="btn-primary uppercase tracking-wide"><Cake className="h-4 w-4" />View Our Menus</a>
-        </div>
-        <div className="mt-6 inline-flex items-center gap-2 rounded-full bg-accent px-4 py-2 text-xs font-medium text-accent-foreground">
-          <Check className="h-3.5 w-3.5 text-primary" />Freshly baked using halaal premium quality ingredients
-        </div>
+
       </div>
       {photo && <div className="relative mx-auto max-w-6xl px-4 pb-14">
         <div className="relative isolate h-64 overflow-hidden rounded-3xl border border-border shadow-lg sm:h-80 md:h-[26rem]" aria-label="Celebration photo slideshow" aria-roledescription="carousel">
           <img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} fetchPriority={slideIndex === 0 ? "high" : "low"} className="absolute inset-0 -z-10 size-full object-cover" />
           <div className="absolute inset-0 -z-0 bg-gradient-to-t from-black/80 via-black/20 to-black/5" />
           <div className="absolute inset-x-0 bottom-0 flex flex-col gap-5 p-5 text-white sm:flex-row sm:items-end sm:justify-between sm:p-8">
-            <div>
-              <p className="text-xs font-semibold tracking-[0.2em] text-white/80 uppercase">Made for your celebrations</p>
+            </div>
               <h2 className="font-display mt-2 text-2xl font-bold sm:text-3xl">{photo.title}</h2>
               <p className="mt-1 text-sm text-white/80">Photo {slideIndex + 1} of {galleryImages.length}</p>
             </div>

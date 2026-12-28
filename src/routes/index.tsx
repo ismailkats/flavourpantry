@@ -92,7 +92,6 @@ function Hero() {
         </div>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
           <a href="#menus" className="btn-primary uppercase tracking-wide"><Cake className="h-4 w-4" />View Our Menus</a>
-
       </div>
       {photo && <div className="relative mx-auto max-w-6xl px-4 pb-14">
         <div className="relative isolate h-64 overflow-hidden rounded-3xl border border-border shadow-lg sm:h-80 md:h-[26rem]" aria-label="Celebration photo slideshow" aria-roledescription="carousel">

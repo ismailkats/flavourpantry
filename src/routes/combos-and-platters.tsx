@@ -22,9 +22,9 @@ export const Route = createFileRoute("/combos-and-platters")({
 const combos = [
   {
     name: "Celebration Combo 1",
-    total: "168 savoury pieces",
+    total: "180 savoury pieces",
     price: "R2,850",
-    items: ["36 Samoosas", "36 Pies", "24 Pizzas", "24 Quiche", "24 Spring Rolls", "24 Half-moons"],
+    items: ["36 Samoosas", "36 Pies", "24 Pizzas", "24 Quiche", "36 Spring Rolls", "24 Half-moons"],
   },
   {
     name: "Celebration Combo 2",

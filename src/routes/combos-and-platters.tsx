@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Check, MessageCircle } from "lucide-react";
 
 import comboCollage from "@/assets/combo-party-collage.webp";
-import { OrderingPolicies, SiteFooter, SiteHeader, waLink } from "@/components/site-shell";
+import { MenuCrossNavigation, OrderingPolicies, SiteFooter, SiteHeader, waLink } from "@/components/site-shell";
 import { savouryPlatters } from "@/lib/menu-data";
 
 export const Route = createFileRoute("/combos-and-platters")({
@@ -50,6 +50,7 @@ function CombosAndPlattersPage() {
             </div>
             <img src={comboCollage} alt="Celebration cake surrounded by sweet treats and savoury platters" width={478} height={478} className="h-64 w-full rounded-3xl border border-border object-cover shadow-md sm:h-80" fetchPriority="high" />
           </div>
+          <MenuCrossNavigation active="combos" />
         </section>
 
         <section className="py-14 md:py-20" aria-labelledby="celebration-combos-heading">

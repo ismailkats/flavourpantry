@@ -35,10 +35,10 @@ function GalleryPage() {
         </section>
         <section className="py-12 md:py-16" aria-label="Food photo gallery">
           <div className="mx-auto grid max-w-6xl grid-cols-2 gap-3 px-4 sm:gap-5 md:grid-cols-3 lg:grid-cols-4">
-            {galleryImages.map((image) => (
-              <button key={image.title} type="button" onClick={() => setSelectedImage(image)} aria-label={`Open ${image.title} photo`} className="group overflow-hidden rounded-2xl border border-border bg-card text-left shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            {galleryImages.map((image, index) => (
+              <button key={`${image.src}-${index}`} type="button" onClick={() => setSelectedImage(image)} aria-label={`Open ${image.title || image.alt || "gallery"} photo`} className="group overflow-hidden rounded-2xl border border-border bg-card text-left shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
                 <img src={image.src} alt={image.alt} width={image.width} height={image.height} className="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-105" loading="lazy" decoding="async" />
-                <span className="block p-3 text-sm font-semibold sm:p-4">{image.title}</span>
+                {image.title.trim() && <span className="block p-3 text-sm font-semibold sm:p-4">{image.title}</span>}
               </button>
             ))}
           </div>
@@ -47,9 +47,9 @@ function GalleryPage() {
       <SiteFooter />
       <Dialog open={selectedImage !== null} onOpenChange={(open) => { if (!open) setSelectedImage(null); }}>
         <DialogContent className="flex h-[100dvh] w-screen max-w-none flex-col items-center justify-center rounded-none border-0 bg-background/95 p-4 sm:p-8">
-          <DialogTitle className="sr-only">{selectedImage?.title ?? "Photo preview"}</DialogTitle>
+          <DialogTitle className="sr-only">{selectedImage?.title || selectedImage?.alt || "Photo preview"}</DialogTitle>
           {selectedImage && <img src={selectedImage.src} alt={selectedImage.alt} width={selectedImage.width} height={selectedImage.height} className="max-h-[82dvh] max-w-full object-contain" />}
-          {selectedImage && <p className="mt-3 text-center text-sm font-semibold">{selectedImage.title}</p>}
+          {selectedImage?.title.trim() && <p className="mt-3 text-center text-sm font-semibold">{selectedImage.title}</p>}
         </DialogContent>
       </Dialog>
     </div>

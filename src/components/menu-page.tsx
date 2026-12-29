@@ -1,5 +1,4 @@
-import { Link } from "@tanstack/react-router";
-import { ArrowLeft, MessageCircle } from "lucide-react";
+import { MessageCircle } from "lucide-react";
 
 import type { MenuSection } from "@/lib/menu-data";
 import { MenuCrossNavigation, orderLink, SiteFooter, SiteHeader } from "@/components/site-shell";
@@ -36,7 +35,6 @@ export function MenuPage({
   sections,
   featuredMobileIndex,
   activeMenu,
-  showBackLink = true,
 }: {
   eyebrow: string;
   title: string;
@@ -44,7 +42,6 @@ export function MenuPage({
   sections: MenuSection[];
   featuredMobileIndex?: number;
   activeMenu: "sweet" | "savoury";
-  showBackLink?: boolean;
 }) {
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -55,13 +52,6 @@ export function MenuPage({
             <p className="section-eyebrow">{eyebrow}</p>
             <h1 className="font-display mt-3 text-4xl font-bold md:text-5xl">{title}</h1>
             <p className="mx-auto mt-4 max-w-2xl text-muted-foreground md:text-lg">{intro}</p>
-            <MenuCrossNavigation active={activeMenu} />
-            {showBackLink && (
-              <Link to="/" className="btn-outline mt-7">
-                <ArrowLeft className="h-4 w-4" />
-                Back to home
-              </Link>
-            )}
           </div>
         </section>
         <section className="py-16 md:py-20">
@@ -69,6 +59,7 @@ export function MenuPage({
             {sections.map((section, index) => <MenuCard key={section.title} section={section} fullWidthMobile={index === featuredMobileIndex} />)}
           </div>
         </section>
+        <MenuCrossNavigation active={activeMenu} />
       </main>
       <SiteFooter />
     </div>

@@ -123,9 +123,9 @@ export const sweetMenu: MenuSection[] = [
     height: 542,
     alt: "Assorted classic dessert cups",
     items: [
-      { name: "Peppermint crisp tart", price: "R30 each" },
-      { name: "Trifle", price: "R30 each" },
-      { name: "Malva pudding", price: "R30 each" },
+      { name: "Peppermint crisp tart", price: "R25 each" },
+      { name: "Trifle", price: "R25 each" },
+      { name: "Malva pudding", price: "R25 each" },
     ],
   },
   {

@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
-import { SiteFooter, SiteHeader } from "@/components/site-shell";
+import { MenuCrossNavigation, SiteFooter, SiteHeader } from "@/components/site-shell";
 import { galleryImages, type GalleryImage } from "@/lib/gallery-data";
 
 export const Route = createFileRoute("/gallery")({
@@ -43,6 +43,7 @@ function GalleryPage() {
             ))}
           </div>
         </section>
+        <MenuCrossNavigation />
       </main>
       <SiteFooter />
       <Dialog open={selectedImage !== null} onOpenChange={(open) => { if (!open) setSelectedImage(null); }}>

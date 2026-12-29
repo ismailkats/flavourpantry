@@ -50,7 +50,6 @@ function CombosAndPlattersPage() {
             </div>
             <img src={comboCollage} alt="Celebration cake surrounded by sweet treats and savoury platters" width={478} height={478} className="h-64 w-full rounded-3xl border border-border object-cover shadow-md sm:h-80" fetchPriority="high" />
           </div>
-          <MenuCrossNavigation active="combos" />
         </section>
 
         <section className="py-14 md:py-20" aria-labelledby="celebration-combos-heading">
@@ -114,6 +113,7 @@ function CombosAndPlattersPage() {
             <OrderingPolicies />
           </div>
         </section>
+        <MenuCrossNavigation active="combos" />
       </main>
       <SiteFooter />
     </div>

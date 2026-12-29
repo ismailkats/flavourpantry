@@ -87,7 +87,7 @@ function Hero() {
           Cakes • Desserts • Halaal Savouries • Celebration Catering
         </p>
         <p className="mt-3 text-muted-foreground md:text-lg">Made fresh to order in Malabar, Gqeberha</p>
-        <div className="mt-7 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-bold tracking-widest text-primary-foreground uppercase shadow-md md:text-base">
+              <div className="mt-7 inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-xs font-bold tracking-widest text-primary-foreground uppercase shadow-md md:text-sm">
           <ShieldCheck className="h-5 w-5" />Strictly Halaal
         </div>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">

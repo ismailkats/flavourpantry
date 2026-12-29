@@ -267,7 +267,7 @@ function Index() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <SiteHeader />
-      <main><Hero /><MenuChoices /><OrderingPolicies /><Contact /><Testimonials /></main>
+      <main><Hero /><MenuChoices /><Contact /><OrderingPolicies /><Testimonials /></main>
       <SiteFooter />
     </div>
   );

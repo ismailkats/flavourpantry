@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Heart, MessageCircle } from "lucide-react";
+import { ChefHat, Heart, MapPin, MessageCircle, PartyPopper, ShieldCheck } from "lucide-react";
 
 import { SiteFooter, SiteHeader, waLink } from "@/components/site-shell";
 
@@ -16,6 +16,37 @@ export const Route = createFileRoute("/about")({
   }),
   component: AboutPage,
 });
+
+function WhyChooseUs() {
+  const reasons = [
+    { icon: ChefHat, title: "Made Fresh to Order", text: "Every order is baked and prepared fresh for your date — nothing sits on a shelf." },
+    { icon: ShieldCheck, title: "100% Fully Halaal", text: "Prepared with premium quality halaal ingredients, start to finish." },
+    { icon: PartyPopper, title: "Perfect for Celebrations", text: "Cakes, platters and combos for farewells, birthdays and family functions." },
+    { icon: MapPin, title: "Proudly Based in Malabar, Gqeberha", text: "A home kitchen serving our local community, with easy collection in Malabar." },
+  ];
+
+  return (
+    <section className="bg-blush py-20">
+      <div className="mx-auto max-w-6xl px-4">
+        <div className="text-center">
+          <p className="section-eyebrow">Why Choose Flavour Pantry?</p>
+          <h2 className="font-display mt-2 text-3xl font-bold md:text-4xl">Made with care, every single order</h2>
+        </div>
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {reasons.map((reason) => (
+            <div key={reason.title} className="menu-card h-full p-7 text-center">
+              <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-accent text-primary">
+                <reason.icon className="h-6 w-6" />
+              </span>
+              <h3 className="font-display mt-4 text-lg font-bold">{reason.title}</h3>
+              <p className="mt-2 text-sm text-muted-foreground">{reason.text}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
 
 function AboutPage() {
   return (
@@ -38,6 +69,7 @@ function AboutPage() {
             <a href={waLink("Hi Flavour Pantry! I'd like to place an order.")} target="_blank" rel="noreferrer" className="btn-primary mt-8"><MessageCircle className="h-4 w-4" />WhatsApp Us</a>
           </div>
         </section>
+        <WhyChooseUs />
       </main>
       <SiteFooter />
     </div>

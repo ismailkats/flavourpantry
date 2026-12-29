@@ -18,5 +18,5 @@ export const Route = createFileRoute("/sweet")({
 });
 
 function SweetPage() {
-  return <MenuPage eyebrow="Sweet Menu" title="Cakes, desserts and sweet treats" intro="Made fresh to order for family gatherings, functions and every celebration worth making sweeter." sections={sweetMenu} activeMenu="sweet" showBackLink={false} />;
+  return <MenuPage eyebrow="Sweet Menu" title="Cakes, desserts and sweet treats" intro="Made fresh to order for family gatherings, functions and every celebration worth making sweeter." sections={sweetMenu} activeMenu="sweet" />;
 }

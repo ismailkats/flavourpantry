@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Facebook, Instagram, Menu, MessageCircle, X } from "lucide-react";
+import { ArrowLeft, Facebook, Instagram, Menu, MessageCircle, X } from "lucide-react";
 import { useState } from "react";
 
 import logo from "@/assets/logo.webp";
@@ -18,42 +18,50 @@ const navLinks = [
   { label: "About Us", to: "/about" as const },
 ];
 
-export function MenuCrossNavigation({ active }: { active: "sweet" | "savoury" | "combos" }) {
+export function MenuCrossNavigation({ active }: { active?: "sweet" | "savoury" | "combos" }) {
   return (
-    <div className="mx-auto mt-6 max-w-md space-y-2.5 px-4">
-      <div className="grid grid-cols-2 gap-2.5">
+    <section aria-label="Page navigation" className="py-10 text-center">
+      <div className="mx-auto max-w-md space-y-2.5 px-4">
+        <div className="grid grid-cols-2 gap-2.5">
+          <Link
+            to="/sweet"
+            className={`rounded-full px-4 py-2.5 text-center text-sm font-semibold transition-colors ${
+              active === "sweet"
+                ? "bg-primary text-primary-foreground shadow-sm"
+                : "border border-border bg-card text-foreground hover:bg-accent"
+            }`}
+          >
+            Sweet Menu
+          </Link>
+          <Link
+            to="/savoury"
+            className={`rounded-full px-4 py-2.5 text-center text-sm font-semibold transition-colors ${
+              active === "savoury"
+                ? "bg-primary text-primary-foreground shadow-sm"
+                : "border border-border bg-card text-foreground hover:bg-accent"
+            }`}
+          >
+            Savoury Menu
+          </Link>
+        </div>
         <Link
-          to="/sweet"
-          className={`rounded-full px-4 py-2.5 text-center text-sm font-semibold transition-colors ${
-            active === "sweet"
+          to="/combos-and-platters"
+          className={`block w-full rounded-full px-4 py-2.5 text-center text-sm font-semibold transition-colors ${
+            active === "combos"
               ? "bg-primary text-primary-foreground shadow-sm"
               : "border border-border bg-card text-foreground hover:bg-accent"
           }`}
         >
-          Sweet Menu
+          Combos &amp; Platters
         </Link>
-        <Link
-          to="/savoury"
-          className={`rounded-full px-4 py-2.5 text-center text-sm font-semibold transition-colors ${
-            active === "savoury"
-              ? "bg-primary text-primary-foreground shadow-sm"
-              : "border border-border bg-card text-foreground hover:bg-accent"
-          }`}
-        >
-          Savoury Menu
-        </Link>
+        <div className="pt-4">
+          <Link to="/" className="btn-outline">
+            <ArrowLeft className="h-4 w-4" />
+            Back to home
+          </Link>
+        </div>
       </div>
-      <Link
-        to="/combos-and-platters"
-        className={`block w-full rounded-full px-4 py-2.5 text-center text-sm font-semibold transition-colors ${
-          active === "combos"
-            ? "bg-primary text-primary-foreground shadow-sm"
-            : "border border-border bg-card text-foreground hover:bg-accent"
-        }`}
-      >
-        Combos &amp; Platters
-      </Link>
-    </div>
+    </section>
   );
 }
 

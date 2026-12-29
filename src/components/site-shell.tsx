@@ -39,9 +39,6 @@ export function SiteHeader() {
               {link.label}
             </Link>
           ))}
-          <a href="/#contact" className="text-sm font-semibold text-foreground hover:text-primary">
-            Contact Us
-          </a>
           <a href={orderLink("online")} target="_blank" rel="noreferrer" className="btn-primary !px-5 !py-2.5">
             <MessageCircle className="h-4 w-4" />
             Order Now

@@ -18,6 +18,45 @@ const navLinks = [
   { label: "About Us", to: "/about" as const },
 ];
 
+export function MenuCrossNavigation({ active }: { active: "sweet" | "savoury" | "combos" }) {
+  return (
+    <div className="mx-auto mt-6 max-w-md space-y-2.5 px-4">
+      <div className="grid grid-cols-2 gap-2.5">
+        <Link
+          to="/sweet"
+          className={`rounded-full px-4 py-2.5 text-center text-sm font-semibold transition-colors ${
+            active === "sweet"
+              ? "bg-primary text-primary-foreground shadow-sm"
+              : "border border-border bg-card text-foreground hover:bg-accent"
+          }`}
+        >
+          Sweet Menu
+        </Link>
+        <Link
+          to="/savoury"
+          className={`rounded-full px-4 py-2.5 text-center text-sm font-semibold transition-colors ${
+            active === "savoury"
+              ? "bg-primary text-primary-foreground shadow-sm"
+              : "border border-border bg-card text-foreground hover:bg-accent"
+          }`}
+        >
+          Savoury Menu
+        </Link>
+      </div>
+      <Link
+        to="/combos-and-platters"
+        className={`block w-full rounded-full px-4 py-2.5 text-center text-sm font-semibold transition-colors ${
+          active === "combos"
+            ? "bg-primary text-primary-foreground shadow-sm"
+            : "border border-border bg-card text-foreground hover:bg-accent"
+        }`}
+      >
+        Combos &amp; Platters
+      </Link>
+    </div>
+  );
+}
+
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
 
@@ -67,9 +106,6 @@ export function SiteHeader() {
               {link.label}
             </Link>
           ))}
-          <a href="/#contact" onClick={() => setOpen(false)} className="rounded-lg px-3 py-2 text-sm font-semibold text-foreground hover:bg-accent">
-            Contact Us
-          </a>
           <a href={orderLink("online")} target="_blank" rel="noreferrer" className="btn-primary mt-2">
             <MessageCircle className="h-4 w-4" />
             Order Now
@@ -105,6 +141,7 @@ export function OrderingPolicies() {
         <li>Collection in Malabar, Gqeberha only.</li>
         <li>Cash or EFT deposit confirms your order; pay the balance on collection or pay in full upfront.</li>
         <li>Deposits are non-refundable once ingredients have been purchased for your order.</li>
+        <li className="sm:col-span-2">Please enquire in advance for availability. Custom cakes and larger catering orders require advance notice.</li>
       </ul>
     </section>
   );
@@ -121,13 +158,13 @@ export function SiteFooter() {
         <p className="max-w-2xl text-sm text-muted-foreground">Goodies are prepared in a kitchen that handles eggs, nuts, gluten, and dairy, and all ingredients are strictly halaal.</p>
         <p className="max-w-lg text-sm font-medium text-foreground">Like and follow us on our social media platforms for our latest menus and specials.</p>
         <div className="flex gap-3">
-          <a href="https://www.facebook.com/share/19USZ4t3z4/" target="_blank" rel="noreferrer" aria-label="Flavour Pantry GQ on Facebook" className="rounded-full bg-accent p-2.5 text-primary">
+          <a href="https://www.facebook.com/share/19USZ4t3z4/" target="_blank" rel="noreferrer" aria-label="Flavour Pantry GQ on Facebook" className="rounded-full bg-[#1877F2] p-2.5 text-white transition-transform hover:scale-105">
             <Facebook className="h-4 w-4" />
           </a>
-          <a href="https://www.instagram.com/jantjiesshumeeze?stkn=MTgwNWt0aDAweTZwaA==" target="_blank" rel="noreferrer" aria-label="Flavour Pantry GQ on Instagram" className="rounded-full bg-accent p-2.5 text-primary">
+          <a href="https://www.instagram.com/jantjiesshumeeze?stkn=MTgwNWt0aDAweTZwaA==" target="_blank" rel="noreferrer" aria-label="Flavour Pantry GQ on Instagram" className="rounded-full bg-gradient-to-tr from-[#F58529] via-[#DD2A7B] to-[#8134AF] p-2.5 text-white transition-transform hover:scale-105">
             <Instagram className="h-4 w-4" />
           </a>
-          <a href="https://www.tiktok.com/@flavorpantrygq?_r=1&_t=ZS-99s8mWjbldh" target="_blank" rel="noreferrer" aria-label="Flavour Pantry GQ on TikTok" className="rounded-full bg-accent p-2.5 text-primary">
+          <a href="https://www.tiktok.com/@flavorpantrygq?_r=1&_t=ZS-99s8mWjbldh" target="_blank" rel="noreferrer" aria-label="Flavour Pantry GQ on TikTok" className="rounded-full bg-black p-2.5 text-white transition-transform hover:scale-105">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4">
               <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
             </svg>

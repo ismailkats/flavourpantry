@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ChefHat, Heart, MapPin, MessageCircle, PartyPopper, ShieldCheck } from "lucide-react";
 
-import { SiteFooter, SiteHeader, waLink } from "@/components/site-shell";
+import { MenuCrossNavigation, SiteFooter, SiteHeader, waLink } from "@/components/site-shell";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -70,6 +70,7 @@ function AboutPage() {
           </div>
         </section>
         <WhyChooseUs />
+        <MenuCrossNavigation />
       </main>
       <SiteFooter />
     </div>

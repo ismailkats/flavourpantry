@@ -1,5 +1,5 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowLeft, Check, MessageCircle } from "lucide-react";
+import { createFileRoute } from "@tanstack/react-router";
+import { Check, MessageCircle } from "lucide-react";
 
 import comboCollage from "@/assets/combo-party-collage.webp";
 import { OrderingPolicies, SiteFooter, SiteHeader, waLink } from "@/components/site-shell";
@@ -47,7 +47,6 @@ function CombosAndPlattersPage() {
               <p className="section-eyebrow">Sweet meets savoury</p>
               <h1 className="font-display mt-3 text-4xl font-bold md:text-5xl">Celebration Combos &amp; Platters</h1>
               <p className="mt-4 max-w-xl text-muted-foreground md:text-lg">Choose a complete celebration spread or a savoury platter made for sharing.</p>
-              <Link to="/" className="btn-outline mt-7"><ArrowLeft className="h-4 w-4" />Back to home</Link>
             </div>
             <img src={comboCollage} alt="Celebration cake surrounded by sweet treats and savoury platters" width={478} height={478} className="h-64 w-full rounded-3xl border border-border object-cover shadow-md sm:h-80" fetchPriority="high" />
           </div>
@@ -60,22 +59,22 @@ function CombosAndPlattersPage() {
               <h2 id="celebration-combos-heading" className="font-display mt-2 text-3xl font-bold md:text-4xl">Celebration Combos</h2>
               <p className="mx-auto mt-3 max-w-2xl text-muted-foreground">A celebration cake, sweet treats and a generous savoury spread together.</p>
             </div>
-            <div className="mt-10 grid gap-6 md:grid-cols-2">
+            <div className="mt-10 grid grid-cols-2 gap-3 sm:gap-6">
               {combos.map((combo) => (
-                <article key={combo.name} className="menu-card flex flex-col overflow-hidden">
-                  <div className="bg-blush p-6 text-center sm:p-8">
-                    <h3 className="font-display text-2xl font-bold sm:text-3xl">{combo.name}</h3>
-                    <p className="mt-2 text-sm font-semibold tracking-wide text-primary uppercase">{combo.total}</p>
+                <article key={combo.name} className="menu-card flex min-w-0 flex-col overflow-hidden">
+                  <div className="bg-blush p-3 text-center sm:p-8">
+                    <h3 className="font-display text-base font-bold sm:text-3xl">{combo.name}</h3>
+                    <p className="mt-1 text-[11px] font-semibold tracking-wide text-primary uppercase sm:mt-2 sm:text-sm">{combo.total}</p>
                   </div>
-                  <div className="flex flex-1 flex-col p-6 sm:p-8">
-                    <ul className="grid flex-1 gap-3 sm:grid-cols-2">
-                      {combo.items.map((item) => <li key={item} className="flex items-center gap-3 text-sm text-muted-foreground"><span className="h-2 w-2 shrink-0 rounded-full bg-primary" />{item}</li>)}
+                  <div className="flex flex-1 flex-col p-3 sm:p-8">
+                    <ul className="grid flex-1 gap-1.5 sm:grid-cols-2 sm:gap-3">
+                      {combo.items.map((item) => <li key={item} className="flex items-center gap-2 text-xs text-muted-foreground sm:gap-3 sm:text-sm"><span className="h-1.5 w-1.5 shrink-0 rounded-full bg-primary sm:h-2 sm:w-2" />{item}</li>)}
                     </ul>
-                    <div className="mt-8 text-center">
-                      <p className="text-xs font-semibold tracking-widest text-muted-foreground uppercase">Price</p>
-                      <p className="font-display mt-1 text-4xl font-bold text-primary">{combo.price}</p>
+                    <div className="mt-5 text-center sm:mt-8">
+                      <p className="text-[11px] font-semibold tracking-widest text-muted-foreground uppercase sm:text-xs">Price</p>
+                      <p className="font-display mt-1 text-2xl font-bold text-primary sm:text-4xl">{combo.price}</p>
                     </div>
-                    <a href={waLink(`Hi Flavour Pantry! I'd like to enquire about the ${combo.name} at ${combo.price}.`)} target="_blank" rel="noreferrer" className="btn-outline mt-6 w-full"><MessageCircle className="h-4 w-4" />Enquire on WhatsApp</a>
+                    <a href={waLink(`Hi Flavour Pantry! I'd like to enquire about the ${combo.name} at ${combo.price}.`)} target="_blank" rel="noreferrer" className="btn-outline mt-4 w-full !px-2 !py-2 text-center text-xs sm:mt-6 sm:!px-4 sm:!py-3 sm:text-sm"><MessageCircle className="h-4 w-4 shrink-0" />Enquire on WhatsApp</a>
                   </div>
                 </article>
               ))}

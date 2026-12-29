@@ -18,5 +18,5 @@ export const Route = createFileRoute("/savoury")({
 });
 
 function SavouryPage() {
-  return <MenuPage eyebrow="Savoury Menu" title="Samoosas, pies and halaal savouries" intro="Freshly prepared with quality halaal ingredients, ready for family tables, functions and easy entertaining." sections={savouryMenu} featuredMobileIndex={2} />;
+  return <MenuPage eyebrow="Savoury Menu" title="Samoosas, pies and halaal savouries" intro="Freshly prepared with quality halaal ingredients, ready for family tables, functions and easy entertaining." sections={savouryMenu} featuredMobileIndex={2} activeMenu="savoury" />;
 }

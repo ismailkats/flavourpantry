@@ -26,20 +26,20 @@ function WhyChooseUs() {
   ];
 
   return (
-    <section className="bg-blush py-20">
+    <section className="bg-blush py-10">
       <div className="mx-auto max-w-6xl px-4">
         <div className="text-center">
           <p className="section-eyebrow">Why Choose Flavour Pantry?</p>
           <h2 className="font-display mt-2 text-3xl font-bold md:text-4xl">Made with care, every single order</h2>
         </div>
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {reasons.map((reason) => (
-            <div key={reason.title} className="menu-card h-full p-7 text-center">
+            <div key={reason.title} className="menu-card h-full p-5 text-center">
               <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-accent text-primary">
                 <reason.icon className="h-6 w-6" />
               </span>
-              <h3 className="font-display mt-4 text-lg font-bold">{reason.title}</h3>
-              <p className="mt-2 text-sm text-muted-foreground">{reason.text}</p>
+              <h3 className="font-display mt-3 text-lg font-bold">{reason.title}</h3>
+              <p className="mt-1.5 text-sm text-muted-foreground">{reason.text}</p>
             </div>
           ))}
         </div>
@@ -53,24 +53,23 @@ function AboutPage() {
     <div className="min-h-screen bg-background text-foreground">
       <SiteHeader />
       <main>
-        <section className="bg-blush py-14 text-center md:py-20">
+        <section className="bg-blush py-8 text-center md:py-10">
           <div className="mx-auto max-w-3xl px-4">
             <p className="section-eyebrow">Est. 2025</p>
-            <h1 className="font-display mt-3 text-4xl font-bold md:text-5xl">Our Story</h1>
-            <p className="mx-auto mt-4 max-w-2xl text-muted-foreground md:text-lg">Homemade sweet and savoury favourites, prepared with care in Malabar.</p>
+            <h1 className="font-display mt-2 text-4xl font-bold md:text-5xl">Our Story</h1>
           </div>
         </section>
-        <section className="py-16 md:py-24">
+        <section className="py-8 md:py-10">
           <div className="mx-auto max-w-3xl px-4 text-center">
             <p className="text-lg text-muted-foreground">Flavour Pantry GQ started in 2025 in a family kitchen in Malabar, Gqeberha, with a simple idea: proper halaal home baking that tastes like it was made for you, because it was.</p>
-            <p className="mt-5 text-lg text-muted-foreground">Orders are baked fresh daily — fancy cakes for tea trays, bento cakes for birthdays, trays of samoosas and pies for Ramadhaan, and combo packages for matric farewells. Nothing sits on a shelf.</p>
-            <p className="mt-5 text-lg text-muted-foreground">We use fresh, premium-quality halaal ingredients, keep our batches small, and treat every order like it is going to our own table.</p>
-            <p className="mt-7 flex items-center justify-center gap-2 font-semibold text-primary"><Heart className="h-5 w-5" />Homemade with love</p>
-            <a href={waLink("Hi Flavour Pantry! I'd like to place an order.")} target="_blank" rel="noreferrer" className="btn-primary mt-8"><MessageCircle className="h-4 w-4" />WhatsApp Us</a>
+            <p className="mt-3 text-lg text-muted-foreground">Orders are baked fresh daily — fancy cakes for tea trays, bento cakes for birthdays, trays of samoosas and pies for Ramadhaan, and combo packages for matric farewells. Nothing sits on a shelf.</p>
+            <p className="mt-3 text-lg text-muted-foreground">We use fresh, premium-quality halaal ingredients, keep our batches small, and treat every order like it is going to our own table.</p>
+            <p className="mt-4 flex items-center justify-center gap-2 font-semibold text-primary"><Heart className="h-5 w-5" />Homemade with love</p>
+            <a href={waLink("Hi Flavour Pantry! I'd like to place an order.")} target="_blank" rel="noreferrer" className="btn-primary mt-5"><MessageCircle className="h-4 w-4" />WhatsApp Us</a>
           </div>
         </section>
         <WhyChooseUs />
-        <MenuCrossNavigation />
+        <MenuCrossNavigation className="py-6" />
       </main>
       <SiteFooter />
     </div>

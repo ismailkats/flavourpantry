@@ -21,9 +21,6 @@ import img20260530015905 from "@/assets/20260530_015905.jpg";
 import img20260627084021 from "@/assets/20260627_084021.jpg";
 import img20260820190049 from "@/assets/20260820_190049.jpg";
 import img20260903202006 from "@/assets/20260903_202006.jpg";
-import img20260903202012 from "@/assets/20260903_202012.jpg";
-import img20260903202017 from "@/assets/20260903_202017.jpg";
-import img20260903202023 from "@/assets/20260903_202023.jpg";
 import img20261009161218 from "@/assets/20261009_161218.jpg";
 import img20261009161310 from "@/assets/20261009_161310.jpg";
 import img20261119195956 from "@/assets/20261119_195956.jpg";
@@ -91,9 +88,6 @@ export const galleryImages: GalleryImage[] = [
   { title: "", src: img20260627084021, alt: "Flavour Pantry GQ baking and catering showcase", width: 1200, height: 900 },
   { title: "", src: img20260820190049, alt: "Flavour Pantry GQ baking and catering showcase", width: 1200, height: 900 },
   { title: "", src: img20260903202006, alt: "Flavour Pantry GQ baking and catering showcase", width: 1200, height: 900 },
-  { title: "", src: img20260903202012, alt: "Flavour Pantry GQ baking and catering showcase", width: 1200, height: 900 },
-  { title: "", src: img20260903202017, alt: "Flavour Pantry GQ baking and catering showcase", width: 1200, height: 900 },
-  { title: "", src: img20260903202023, alt: "Flavour Pantry GQ baking and catering showcase", width: 1200, height: 900 },
   { title: "", src: img20261009161218, alt: "Flavour Pantry GQ baking and catering showcase", width: 1200, height: 900 },
   { title: "", src: img20261009161310, alt: "Flavour Pantry GQ baking and catering showcase", width: 1200, height: 900 },
   { title: "", src: img20261119195956, alt: "Flavour Pantry GQ baking and catering showcase", width: 1200, height: 900 },

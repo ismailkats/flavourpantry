@@ -37,7 +37,7 @@ function GalleryPage() {
           <div className="mx-auto grid max-w-6xl grid-cols-2 gap-3 px-4 sm:gap-5 md:grid-cols-3 lg:grid-cols-4">
             {galleryImages.map((image, index) => (
               <button key={`${image.src}-${index}`} type="button" onClick={() => setSelectedImage(image)} aria-label={`Open ${image.title || image.alt || "gallery"} photo`} className="group overflow-hidden rounded-2xl border border-border bg-card text-left shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
-                <img src={image.src} alt={image.alt} width={image.width} height={image.height} className="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-105" loading="lazy" decoding="async" />
+                <img src={image.src} alt={image.alt} width={image.width} height={image.height} className="aspect-[4/3] w-full bg-card object-contain p-1 transition-transform duration-300 group-hover:scale-105" loading="lazy" decoding="async" />
                 {image.title.trim() && <span className="block p-3 text-sm font-semibold sm:p-4">{image.title}</span>}
               </button>
             ))}

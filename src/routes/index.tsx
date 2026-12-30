@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
-import { Cake, ChevronLeft, ChevronRight, Croissant, Mail, MapPin, MessageCircle, Pause, Play, ShieldCheck } from "lucide-react";
+import { Cake, Croissant, Mail, MapPin, MessageCircle, ShieldCheck } from "lucide-react";
 
 import heroAvif from "@/assets/hero.avif";
 import heroImg from "@/assets/hero.webp";
@@ -52,10 +52,6 @@ function Hero() {
     return () => window.clearInterval(timer);
   }, [playing]);
 
-  const showPhoto = (direction: number) => {
-    setPlaying(false);
-    setSlideIndex((current) => (current + direction + galleryImages.length) % galleryImages.length);
-  };
   const photo = galleryImages[slideIndex];
 
   return (
@@ -86,11 +82,6 @@ function Hero() {
             <div className="absolute inset-x-0 bottom-0 flex flex-col gap-5 p-5 text-white sm:flex-row sm:items-end sm:justify-between sm:p-8">
               <div>
                 {photo.title && <h2 className="font-display mt-2 text-2xl font-bold sm:text-3xl">{photo.title}</h2>}
-              </div>
-              <div className="flex items-center gap-2">
-                <button type="button" onClick={() => showPhoto(-1)} aria-label="Previous photo" className="rounded-full border border-white/50 bg-black/25 p-3 text-white hover:bg-black/50"><ChevronLeft className="h-5 w-5" /></button>
-                <button type="button" onClick={() => setPlaying((current) => !current)} aria-label={playing ? "Pause slideshow" : "Play slideshow"} className="rounded-full border border-white/50 bg-black/25 p-3 text-white hover:bg-black/50">{playing ? <Pause className="h-5 w-5" /> : <Play className="h-5 w-5" />}</button>
-                <button type="button" onClick={() => showPhoto(1)} aria-label="Next photo" className="rounded-full border border-white/50 bg-black/25 p-3 text-white hover:bg-black/50"><ChevronRight className="h-5 w-5" /></button>
               </div>
             </div>
           </div>
@@ -172,7 +163,6 @@ function Testimonials() {
   }, [playing]);
 
   const showReview = (direction: number) => {
-    setPlaying(false);
     setReviewIndex((current) => (current + direction + testimonials.length) % testimonials.length);
   };
 
@@ -208,17 +198,6 @@ function Testimonials() {
               <p className="mt-4 text-sm font-semibold">{review.name} <span className="font-normal text-muted-foreground">· {review.tag}</span></p>
             </article>
           )}
-          <div className="mt-6 flex items-center justify-center">
-            <button
-              type="button"
-              onClick={() => setPlaying((current) => !current)}
-              aria-label={playing ? "Stop automatic reviews" : "Start automatic reviews"}
-              className="inline-flex items-center gap-1.5 rounded-full border border-border px-3.5 py-1.5 text-xs font-medium text-muted-foreground hover:bg-accent hover:text-foreground"
-            >
-              {playing ? <Pause className="h-3.5 w-3.5" /> : <Play className="h-3.5 w-3.5" />}
-              {playing ? "Stop automatic reviews" : "Start automatic reviews"}
-            </button>
-          </div>
         </div>
       </div>
     </section>

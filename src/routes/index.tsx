@@ -76,8 +76,8 @@ function Hero() {
       </div>
       {photo && (
         <div className="relative mx-auto max-w-6xl px-4 pb-14">
-          <div className="relative isolate h-64 overflow-hidden rounded-3xl border border-border shadow-lg sm:h-80 md:h-[26rem]" aria-label="Celebration photo slideshow" aria-roledescription="carousel">
-            <img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} fetchPriority={slideIndex === 0 ? "high" : "low"} className="absolute inset-0 -z-10 size-full object-cover" />
+          <div className="relative isolate h-64 overflow-hidden rounded-3xl border border-border bg-card shadow-lg sm:h-80 md:h-[26rem]" aria-label="Celebration photo slideshow" aria-roledescription="carousel">
+            <img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} fetchPriority={slideIndex === 0 ? "high" : "low"} className="absolute inset-0 -z-10 size-full bg-card object-contain" />
             <div className="absolute inset-0 -z-0 bg-gradient-to-t from-black/80 via-black/20 to-black/5" />
             <div className="absolute inset-x-0 bottom-0 flex flex-col gap-5 p-5 text-white sm:flex-row sm:items-end sm:justify-between sm:p-8">
               <div>
@@ -101,7 +101,7 @@ function MenuChoices() {
         </div>
         <div className="mt-12 grid grid-cols-2 gap-3 md:gap-8">
           <article className="menu-card">
-            <img src={sweetAsset} alt="Pink mixer decorated with flowers and cupcakes" width={736} height={1288} className="h-36 w-full object-cover object-center sm:h-52 md:h-72" loading="lazy" decoding="async" />
+            <img src={sweetAsset} alt="Pink mixer decorated with flowers and cupcakes" width={736} height={1288} className="h-40 w-full bg-card object-contain sm:h-56 md:h-72" loading="lazy" decoding="async" />
             <div className="p-3 sm:p-5 md:p-8">
               <div className="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:gap-3"><span className="rounded-full bg-accent p-2 text-primary"><Cake className="h-4 w-4 sm:h-5 sm:w-5" /></span><h3 className="font-display text-base font-bold uppercase tracking-wide sm:text-xl md:text-2xl">Sweet Treats</h3></div>
               <p className="mt-3 text-xs text-muted-foreground sm:text-sm md:text-base">Cakes • Cupcakes • Bento Cakes • Cheesecakes • Desserts • Fancies</p>
@@ -109,7 +109,7 @@ function MenuChoices() {
             </div>
           </article>
           <article className="menu-card">
-            <img src={savouryAsset} alt="Flavour Pantry GQ halaal savoury platter" width={1275} height={1233} className="h-36 w-full object-cover object-center sm:h-52 md:h-72" loading="lazy" decoding="async" />
+            <img src={savouryAsset} alt="Flavour Pantry GQ halaal savoury platter" width={1275} height={1233} className="h-40 w-full bg-card object-contain sm:h-56 md:h-72" loading="lazy" decoding="async" />
             <div className="p-3 sm:p-5 md:p-8">
               <div className="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:gap-3"><span className="rounded-full bg-accent p-2 text-primary"><Croissant className="h-4 w-4 sm:h-5 sm:w-5" /></span><h3 className="font-display text-base font-bold uppercase tracking-wide sm:text-xl md:text-2xl">Savoury Favourites</h3></div>
               <p className="mt-3 text-xs text-muted-foreground sm:text-sm md:text-base">Samoosas • Pies • Quiche • Pizza • Wraps • Subs</p>
@@ -118,7 +118,7 @@ function MenuChoices() {
           </article>
         </div>
         <article className="menu-card mt-6 grid overflow-hidden md:grid-cols-2">
-          <img src={comboCollage} alt="Celebration cake surrounded by sweet treats and savoury platters" width={478} height={478} className="h-48 w-full object-cover sm:h-64 md:h-full md:min-h-72" loading="lazy" decoding="async" />
+          <img src={comboCollage} alt="Celebration cake surrounded by sweet treats and savoury platters" width={478} height={478} className="h-52 w-full bg-card object-contain sm:h-64 md:h-full md:min-h-72" loading="lazy" decoding="async" />
           <div className="flex flex-col items-start justify-center p-5 sm:p-8 md:p-10">
             <p className="section-eyebrow">A little of everything</p>
             <h3 className="font-display mt-2 text-2xl font-bold sm:text-3xl">Combos & Platters</h3>

@@ -1,6 +1,6 @@
 import bentoCake from "@/assets/bento_cake.webp";
 import blueCupcakes from "@/assets/blue_cupcakes.webp";
-import cadburyAsset from "@/assets/cadbury-ganache-clear.webp";
+import cadburyAsset from "@/assets/GANACHE.jpg";
 import cheesecakesAsset from "@/assets/cheesecakes.webp";
 import dessertsAsset from "@/assets/desserts.webp";
 import fancyCakesAsset from "@/assets/FANCY CAKES. 4.jpg";
@@ -45,8 +45,8 @@ export const sweetMenu: MenuSection[] = [
   {
     title: "Cadbury Ganache Cakes",
     image: cadburyAsset,
-    width: 720,
-    height: 742,
+    width: 1152,
+    height: 864,
     alt: "Cadbury ganache bundt cake",
     items: [
       { name: "Large Cadbury ganache bundt cake", price: "R350" },

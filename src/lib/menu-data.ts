@@ -3,7 +3,7 @@ import blueCupcakes from "@/assets/blue_cupcakes.webp";
 import cadburyAsset from "@/assets/cadbury-ganache-clear.webp";
 import cheesecakesAsset from "@/assets/cheesecakes.webp";
 import dessertsAsset from "@/assets/desserts.webp";
-import fancyCakesAsset from "@/assets/fancy-cakes-platter.webp";
+import fancyCakesAsset from "@/assets/FANCY CAKES. 4.jpg";
 import pieAsset from "@/assets/pie-menu.webp";
 import samoosaAsset from "@/assets/samoosa-menu.webp";
 import savouryMenuAsset from "@/assets/savoury-menu.webp";
@@ -32,8 +32,8 @@ export const sweetMenu: MenuSection[] = [
   {
     title: "Fancy Cakes Platter",
     image: fancyCakesAsset,
-    width: 370,
-    height: 259,
+    width: 1448,
+    height: 1086,
     alt: "Assorted fancy cakes platter",
     description:
       "A beautiful mixed platter — pastry horns, caramel tarts, chocolate eclairs, lemon curd tarts, granadilla & pineapple tarts, lamingtons, milk tarts, vanilla cupcakes and snow balls.",

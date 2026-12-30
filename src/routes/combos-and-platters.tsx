@@ -48,7 +48,7 @@ function CombosAndPlattersPage() {
               <h1 className="font-display mt-3 text-4xl font-bold md:text-5xl">Celebration Combos &amp; Platters</h1>
               <p className="mt-4 max-w-xl text-muted-foreground md:text-lg">Choose a complete celebration spread or a savoury platter made for sharing.</p>
             </div>
-            <img src={comboCollage} alt="Celebration cake surrounded by sweet treats and savoury platters" width={478} height={478} className="h-64 w-full rounded-3xl border border-border object-cover shadow-md sm:h-80" fetchPriority="high" />
+            <img src={comboCollage} alt="Celebration cake surrounded by sweet treats and savoury platters" width={478} height={478} className="h-64 w-full rounded-3xl border border-border bg-card object-contain p-1 shadow-md sm:h-80" fetchPriority="high" />
           </div>
         </section>
 

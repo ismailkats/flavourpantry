@@ -6,7 +6,7 @@ import { MenuCrossNavigation, orderLink, SiteFooter, SiteHeader } from "@/compon
 function MenuCard({ section, fullWidthMobile = false }: { section: MenuSection; fullWidthMobile?: boolean }) {
   return (
     <article className={`menu-card flex min-w-0 flex-col ${fullWidthMobile ? "col-span-2 sm:col-span-1" : ""}`}>
-      <img src={section.image} alt={section.alt} width={section.width} height={section.height} className="h-36 w-full object-cover sm:h-44 md:h-56" loading="lazy" decoding="async" />
+      <img src={section.image} alt={section.alt} width={section.width} height={section.height} className="h-44 w-full bg-card object-contain p-1 sm:h-52 md:h-64" loading="lazy" decoding="async" />
       <div className="flex flex-1 flex-col p-3 sm:p-5 md:p-6">
         <h2 className="font-display text-xl font-bold">{section.title}</h2>
         {section.description && <p className="mt-2 text-sm text-muted-foreground">{section.description}</p>}
